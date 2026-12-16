@@ -1,7 +1,7 @@
 {
-  "version_code": 39,
+  "version_code": 40,
   "version_name": "0.1.0",
-  "apk_url": "https://github.com/algx2x-bot/NullM-Updates/releases/download/v39/NullM.apk",
-  "sha256": "1ef4e6f7680f37538be340941c2f3997fc32406d78b6b7ff5da6782737ab5193",
+  "apk_url": "https://github.com/algx2x-bot/NullM-Updates/releases/download/v40/NullM.apk",
+  "sha256": "6c1de88c887e985cc5e750cf69318512c06b2cdf897eab964280df9322bcfad8",
   "release_notes": "On-device model support and improvements."
 }
